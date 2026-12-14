@@ -1,4 +1,4 @@
-import './style.css';
+
 const cards = document.querySelectorAll('.project-card');
 cards.forEach((card) => card.addEventListener('click', () => card.classList.toggle('is-selected')));
 const links = document.querySelectorAll('.site-header nav a');
